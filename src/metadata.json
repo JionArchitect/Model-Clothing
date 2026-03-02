@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Studio",
+  "description": "Professional portrait generator and editor powered by Gemini 2.5 Flash Image. Generate full-body portraits with custom clothing, poses, and studio backgrounds.",
+  "requestFramePermissions": []
+}
